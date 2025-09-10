@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddq5am4y17538"]
+
+[ext_resource type="Script" uid="uid://cwghtl6twucqn" path="res://reel.gd" id="1_cta4m"]
+[ext_resource type="Texture2D" uid="uid://dkvmvqibqpty5" path="res://sprites/Безымянный.png" id="2_fgkov"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_fgkov"]
+light_mode = 2
+
+[node name="Reel" type="Node2D"]
+script = ExtResource("1_cta4m")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+blend_mode = 2
+texture = ExtResource("2_fgkov")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_fgkov")
